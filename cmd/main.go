@@ -1,14 +1,25 @@
 package main
 
 import (
+	"Myshazanyt/Novikov-dz/config"
 	"Myshazanyt/Novikov-dz/internal/pages"
+	"Myshazanyt/Novikov-dz/pkg/logger"
+
+	slogfiber "github.com/samber/slog-fiber"
 
 	"github.com/gofiber/fiber/v2"
 )
 
 func main() {
+	config.Init()
+	config.NewDatabaseConfig()
+	loadConfig := config.NewLogConfig()
+	customLogger := logger.NewLogger(loadConfig)
+
 	app := fiber.New()
-	pages.NewPagesHandler(app)
+	app.Use(slogfiber.New(customLogger))
+
+	pages.NewPagesHandler(app, customLogger)
 
 	app.Listen(":3000")
 }
