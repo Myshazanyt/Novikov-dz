@@ -8,6 +8,7 @@ import (
 	slogfiber "github.com/samber/slog-fiber"
 
 	"github.com/gofiber/fiber/v2"
+	"github.com/gofiber/template/html/v2"
 )
 
 func main() {
@@ -15,8 +16,11 @@ func main() {
 	config.NewDatabaseConfig()
 	loadConfig := config.NewLogConfig()
 	customLogger := logger.NewLogger(loadConfig)
+	engine := html.New("./html", ".html")
 
-	app := fiber.New()
+	app := fiber.New(fiber.Config{
+		Views: engine,
+	})
 	app.Use(slogfiber.New(customLogger))
 
 	pages.NewPagesHandler(app, customLogger)
