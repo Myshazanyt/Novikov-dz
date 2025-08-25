@@ -1,6 +1,8 @@
 package pages
 
 import (
+	"Myshazanyt/Novikov-dz/pkg/tadapter"
+	"Myshazanyt/Novikov-dz/views"
 	"log/slog"
 
 	"github.com/gofiber/fiber/v2"
@@ -16,10 +18,10 @@ func NewPagesHandler(router fiber.Router, customLogger *slog.Logger) {
 		router:       router,
 		customLogger: customLogger,
 	}
-	router.Get("/", h.hello)
+	router.Get("/", h.home)
 }
 
-func (h *PagesHandler) hello(c *fiber.Ctx) error {
-	category := []string{"#Еда", "#Животные", "#Машины", "#Спорт", "#Музыка", "#Технологии", "#Прочее"}
-	return c.Render("page", category)
+func (h *PagesHandler) home(c *fiber.Ctx) error {
+	component := views.Main()
+	return tadapter.Render(c, component)
 }

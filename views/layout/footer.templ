@@ -1,0 +1,38 @@
+package layout
+
+templ Footer() {
+    @FooterStyle()
+    <div class="footer">
+        <a href="#" class="footer__href">Правила обработки персональных данных</a>
+        <a href="#" class="footer__href">Все права защищены 2025</a>
+    </div>
+}
+
+templ FooterStyle() {
+    <style>
+        .footer{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: var(--color-background);
+            color: var(--color-font-background);
+            font-size: var(--font-size-background);
+            border-top-right-radius: var(--border-radius);
+            border-bottom-right-radius: var(--border-radius);
+            width: 908px;
+            height: 48px;
+            margin-top: 60vh;
+            padding: 8px 12px 8px 205px;
+            gap: 16px;
+        }
+        .footer__href{
+            text-decoration: none;
+            color: var(--color-font-background);
+            font-size: var(--font-size-background);
+            align-self: center;
+        }
+        .footer__href:hover{
+            text-decoration: underline;
+        }
+    </style>
+}

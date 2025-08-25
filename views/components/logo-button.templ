@@ -1,0 +1,27 @@
+package components
+
+templ LogoButton(title string) {
+    @LogoButtonStyle()
+    <a href="#" class="logo__button">{ title }</a>
+}
+
+templ LogoButtonStyle() {
+    <style>
+        .logo__button {
+            text-decoration: none;
+            font-family: Roboto;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 22px;
+            leading-trim: NONE;
+            line-height: 100%;
+            letter-spacing: 0px;
+            vertical-align: middle;
+            cursor: pointer;
+            color: var(--logo-font-color);
+        }
+        .logo__button > a:hover {
+            color: #F81539;
+        }
+    </style>
+}

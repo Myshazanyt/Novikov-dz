@@ -1,0 +1,24 @@
+package components
+
+templ Search(title string) {
+    @SearchStyle()
+    <input type="search" class="search" placeholder={title}/>
+}
+
+templ SearchStyle() {
+<style>
+        .search{
+            width: 359px;
+            border: none;
+            gap: 20px;
+            border-radius: 12px;
+            padding: 14px 16px 14px 16px;
+            background: var(--color-background);
+            color: var(--color-font-background);
+            background-image: url("/public/images/search.svg");
+            background-size: 20px 20px;
+            background-repeat: no-repeat;
+            background-position: 95% 50%;
+        }
+</style>
+}

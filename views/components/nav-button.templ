@@ -1,0 +1,24 @@
+package components
+
+templ NavButton(title string) {
+    @NavButtonStyle()
+    <button class="nav__button">
+        <span>{ title }</span>
+    </button>
+}
+
+templ NavButtonStyle() {
+    <style>
+        .nav__button{
+            display: flex;
+            align-items: center;
+            // gap: 0 2px;
+            background: none;
+            color: var(--color-font-primary);
+            font-size: var(--font-size-primary);
+            cursor: pointer;
+            border: none;
+            font-weight: 500;
+        }
+    </style>
+}

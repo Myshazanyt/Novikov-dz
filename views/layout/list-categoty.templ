@@ -1,0 +1,62 @@
+package layout
+
+import "Myshazanyt/Novikov-dz/views/components"
+
+
+templ ListCategory() {
+    @ListCategoryStyle()
+    <div class="main__block">
+        <div class="block">
+            <div class="block__left">
+                @components.CategoryButton("#Еда","background-image: url(/public/images/category-images/food.jpg);")
+                @components.CategoryButton("#Животные","background-image: url(/public/images/category-images/animals.jpg);")
+                @components.CategoryButton("#Машины","background-image: url(/public/images/category-images/cars.jpg);")
+                @components.CategoryButton("#Спорт","background-image: url(/public/images/category-images/sport.jpg);")
+                @components.CategoryButton("#Музыка","background-image: url(/public/images/category-images/music.jpg);")
+                @components.CategoryButton("#Технологии","background-image: url(/public/images/category-images/technology.jpg);")
+                @components.CategoryButton("#Прочее","background-image: url(/public/images/category-images/other.jpg);")
+            </div>
+            <div class="block__right">
+                @components.ScrollButton()
+            </div>
+        </div>
+    </div>
+}
+
+templ ListCategoryStyle() {
+<style>
+        .main__block{
+            display: flex;
+            flex: 0 1 auto;
+            justify-content: center;
+            align-items: center;
+            // height: 68px;
+        }
+        .block{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: var(--color-background);
+            border-radius: var(--border-radius); 
+            // width: 1512px;
+            // padding: 45px 204px;
+            // gap: 68px;
+            // margin-left: 204px;
+            // margin-right: 204px;
+            // height: 68px;
+        }
+        .block__left{
+            display: flex;
+            flex: 1;
+            align-items: center;
+            // padding: 10px;
+            // gap: 10px;
+        }
+        .block__right{
+            display: flex;
+            flex: 1;
+            align-items: center;
+            // gap: 25px;
+        }
+    </style>
+}

@@ -1,0 +1,46 @@
+package layout
+
+import "Myshazanyt/Novikov-dz/views/components"
+
+templ Menu() {
+    @MenuStyle()
+    <div class="menu">
+        <div class="menu__left">
+            @components.LogoButton("Новости")
+            @components.DetailsButton("Категории")
+            @components.NavButton("Контакты")
+            // <a class="menu__right-link">Контакты</a>
+        </div>
+        <div class="menu__right">
+            @components.Search("Найти новость")
+            @components.NavButton("Вход")
+            @components.NavButton("Регистрация")
+        </div>
+    </div>
+}
+
+templ MenuStyle() {
+        <style>
+        .menu{
+            display: flex;
+            justify-content: space-between;
+            padding: 45px 204px;
+            gap: 68px;
+            height: 48px;
+            align-items: center;
+            width: 100%;
+        }
+        .menu__left{
+            display: flex;
+            align-items: center;
+            gap: 68px;
+            // flex: 0 1 auto;
+        }
+        .menu__right{
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            // flex: 0 1 auto;
+        }
+    </style>
+}
