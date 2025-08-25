@@ -1,0 +1,25 @@
+package components
+
+templ DetailsButton(title string) {
+    @DetailsButtonStyle()
+    <button class="details__button">
+        <span>{ title }</span>
+        <img src="/public/images/det-button.svg" alt="Иконка разворота списка">
+     </button>
+}
+
+templ DetailsButtonStyle() {
+    <style>
+        .details__button{
+            display: flex;
+            align-items: center;
+            gap: 0 2px;
+            background: none;
+            color: var(--color-font-primary);
+            font-size: var(--font-size-primary);
+            cursor: pointer;
+            border: none;
+            font-weight: 500;
+        }
+    </style>
+}

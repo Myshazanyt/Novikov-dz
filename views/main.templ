@@ -1,0 +1,17 @@
+package views
+
+import "Myshazanyt/Novikov-dz/views/layout"
+
+templ Main() {
+    @layout.Layout(layout.LayoutProps{
+        Title: "Главная",
+        MetaDescription: "Новостной сайт",
+    }){
+    <main class="main">
+        @layout.Menu()
+        @layout.ListCategory()
+        @layout.Footer()
+    </main>
+    }
+}
+

@@ -1,0 +1,21 @@
+:root {
+    --color-font-primary: #3E3232;
+    --font-size-primary: 16px;
+    --color-background: #F5F5F5;
+    --color-font-background: #3E3232BF;
+    --font-size-background: 12px;
+    --border-radius: 12px;
+    --logo-font-color: #FC4308;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}

@@ -1,0 +1,26 @@
+package components
+
+templ ScrollButton() {
+    @ScrollButtonStyle()
+    <button class="scroll__button">
+        <img src="/public/images/category-scroll-button.svg" alt="Иконка перехода дальше">
+     </button>
+}
+
+templ ScrollButtonStyle() {
+    <style>
+        .scroll__button{
+            display: flex;
+            align-items: center;
+            border: none;
+            flex: 1 1 144px;
+            // gap: 0 2px;
+            background: none;
+            // color: var(--color-font-primary);
+            // font-size: var(--font-size-primary);
+            // cursor: pointer;
+            // border: none;
+            // font-weight: 500;
+        }
+    </style>
+}

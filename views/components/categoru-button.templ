@@ -1,0 +1,49 @@
+package components
+
+templ CategoryButton(title, url string) {
+    @CategoryButtonStyle(url)
+    <div class="box" style={url}>
+        <button class="category__button">
+        { title }
+        </button>
+    </div>
+}
+
+templ CategoryButtonStyle(url string) {
+    <style>
+        .box {
+            display: flex;
+            // background-image: url("/public/images/category-images/food.jpg");
+            background-size: 100% 170%;
+            background-position: center;
+            background-repeat: no-repeat;
+            justify-content: center;
+            align-items: center;
+            flex: 1 1 auto;
+            border: none;
+            border-radius:var(--border-radius);
+            margin-left: 14px;
+            // padding: 14px;
+        }
+        .category__button{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex: 1 1 auto;
+            border: none;
+            // margin-left: 14px;
+            padding: 14px;
+            // gap: 0 2px;
+            color: #FFFFFF;
+            font-size: var(--font-size-primary);
+            cursor: pointer;
+            // background-color: green;
+            border-radius:var(--border-radius);
+            font-weight: 500;
+            background-color:#00000033;
+            backdrop-filter: blur(3px);
+            width: 120px;
+            // height: 48px;
+        }
+    </style>
+}
